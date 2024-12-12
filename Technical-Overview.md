@@ -2,7 +2,7 @@
 
 From a technical perspective, the application is a distributed system based on the **Client-Server** architecture. The server side provides resources and services that can be accessed by a large number of distributed clients.
 
-![client-server_model_1253 (3)](https://github.com/user-attachments/assets/787497c5-fe68-400e-b083-21e068a077d7)
+![client-server_model_1253 (3)](https://github.com/user-attachments/assets/b84d8be9-7209-47bc-8672-742969cfacc5)
 
 Clients initiate interactions with the server by invoking its services as needed and waiting for the results of those requests.
 Communication between these two components is facilitated through a REST API, while the data is securely stored in a database.
