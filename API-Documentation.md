@@ -53,14 +53,14 @@ Steps to Use:
 
 1. Navigate to the POST /category endpoint in the Swagger UI.
 
-![Screenshot_14](https://github.com/user-attachments/assets/e472083d-4664-45b6-a745-3b1c803af0a7)
+![Screenshot_14](https://github.com/user-attachments/assets/96f7cc44-597d-4e62-a36e-806cef9badd0)
 
 2. Click the "Try it out" button to enable editing.
 3. Fill in the request body with the required data (e.g., category name and description).
 4. Click "Execute" to send the request.
 
-![Screenshot_12](https://github.com/user-attachments/assets/940d3ecd-186e-4425-b5ad-c2394d88eec3)
+![Screenshot_12](https://github.com/user-attachments/assets/c9911bb8-7d31-49b8-889a-3c37a54f2df6)
 
 5. Review the response details, which confirm the category's successful creation or show an error if any issues arise.
 
-![Screenshot_13](https://github.com/user-attachments/assets/1dec31c5-9486-4ca2-a9d1-1c8a1de6cb17)
+![Screenshot_13](https://github.com/user-attachments/assets/c9992529-0514-4dfe-b8f4-a6eaf58518e4)
