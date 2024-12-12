@@ -1,4 +1,4 @@
-![database](https://github.com/user-attachments/assets/666c945a-5df4-4a06-be22-53a1eeff49f1)
+![database](https://github.com/user-attachments/assets/2dfb1b0a-f16a-43f4-b10b-b7ae16d2ac07)
 
 #### **1. Users Table**
 - **Purpose**: Stores information about the users of the application, including both customers and farmers.
