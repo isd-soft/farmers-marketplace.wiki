@@ -6,7 +6,7 @@
 
 ### General Information
 #### **Logo**
-<img src="https://github.com/user-attachments/assets/387defaf-eb11-4c2a-a275-c047322d408c" width="150" />
+<img src="https://github.com/user-attachments/assets/f647bfb0-89de-447c-bb79-debcc0df5adc" width="150" />
 
 #### **Platform Overview**
 Farmers Marketplace acts as a centralized hub for farmers, artisans, and consumers to interact directly. The platform bridges the gap between producers and consumers, promoting local commerce and sustainability.
